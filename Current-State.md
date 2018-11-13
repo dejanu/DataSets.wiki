@@ -23,6 +23,11 @@
 8. Deploy the image as a web service in Azure
 
 
+***
+Generate ML model using automated machine learning.  
+![automated ML](https://docs.microsoft.com/en-us/azure/machine-learning/service/media/tutorial-auto-train-models/flow2.png)
+
+
 
 
 
