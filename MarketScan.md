@@ -1,4 +1,9 @@
-### Build your own Data Science Platform   
+### Build your own Data Science Platform    
+
+
+
+
+![Unicornish](https://cdn-images-1.medium.com/max/1750/1*a6UAjooAxPyzpyX4Y9ca5Q.png)
 
 1. Source: [Beyond Jupyter](https://github.com/jgoerner/)  
 
