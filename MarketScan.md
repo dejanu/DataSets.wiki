@@ -8,7 +8,9 @@
 * Containerize your superset server: `docker run -d -p 8088:8088 tylefowler/superset`  
 * Create connection string to db: `postgresql://username:password@host` eg: `postgresql://postgres:postgres@postgres`   
 
-2. Source: [Iris Model](https://gitlab.com/dejdej/iris_ml)  
+2. Source: [Iris Model](https://gitlab.com/dejdej/iris_ml)   
+
+
 **Tool-stack:** Gitlab (Source Version Control and Docker registry), Heroku or Openshift (Paas), Nameko (wrapper in order to expose the model)  
  
 
