@@ -71,6 +71,14 @@ CEO Sai Prashanth Soundararaj was Deep Learning Researcher at Microsoft
 
 **Description**: upload Data and get a ML API instantly   
 
+***      
+
+### Cognitive Computing
+
+[Website](http://www.cognub.com/index.php/cognitive-computing/)     
+
+**Description**: We build and deploy domain-specific AI solutions powered by machine learning models and NLP. Our solutions are driven by API’s which can easily get integrated with your existing applications and business processes with KPI measurements built on top of it.   
+
 ***   
 ### Microsoft Azure ML Services  
 
