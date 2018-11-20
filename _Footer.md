@@ -1,1 +1,0 @@
-![http://www.cognub.com/wp-content/uploads/2016/02/1.png](StateOfML)
