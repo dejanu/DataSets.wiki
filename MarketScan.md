@@ -1,6 +1,4 @@
-### Build your own Data Science Platform    
-
-
+## Build your own Data Science Platform    
 
 
 ![Unicornish](https://cdn-images-1.medium.com/max/1750/1*a6UAjooAxPyzpyX4Y9ca5Q.png)
@@ -43,8 +41,37 @@ _Fun Facts_:
 "Experience rapid growth in the first AI startup to be funded by Google" - stated in job description   
 State of ML report from Algorithmia regarding ML use-cases: "Generating customer insights and intelligence (#1), improving the customer
 experience (#2), interacting with customers (#5), increasing customer
-satisfaction (#6), and retaining customers (#7)" 
- 
+satisfaction (#6), and retaining customers (#7)"    
+
+***
+
+### Floydhub     
+
+[Website](https://www.floydhub.com/)  
+
+**Description**: use FloydHub Workspace a fully configured development environment for deep learning in the cloud    
+
+**Features**:   
+* Models are exposed via REST APIs
+* GPU-enabled workspace (Latest NVIDIA Tesla GPUs and powerful CPU tiers. Fully configured with high performance SSD and high bandwidth network)  
+* Integration with Github  
+* Built-In metrics and alerts (CPU or GPU utilization or training accuracy, loss)    
+
+![floydhub cloud IDE](https://www.floydhub.com/static/media/workspace-2.9632c42f.png)
+
+_Fun Facts_:   
+
+CEO Sai Prashanth Soundararaj was Deep Learning Researcher at Microsoft   
+
+***
+
+### Nanontes
+
+[Website](https://nanonets.com/)     
+
+**Description**: upload Data and get a ML API instantly 
+
+
 
 
 
