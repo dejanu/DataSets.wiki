@@ -42,6 +42,7 @@ satisfaction (#6), and retaining customers (#7)"
 _Fun Facts_:   
 
 CEO Sai Prashanth Soundararaj was Deep Learning Researcher at Microsoft   
+You will be charged for the entire duration that your workspace is running . 
 
 ***
 
