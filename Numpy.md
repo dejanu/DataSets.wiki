@@ -16,7 +16,10 @@ nd = np.array(a)
 print(nd)
 [1,1,2,0]
 ```
-* Numpy arrays refer to dimensions as axes and the number of axes(dimension) is the RANK of the ndarray:
+
+
+
+* Numpy arrays refer to dimensions as axes and the number of axes(dimension) is the RANK of the `ndarray`:
 
 ```python
 matrix = np.array([[1,2,3],[4,5,6]])
@@ -24,7 +27,7 @@ matrix = np.array([[1,2,3],[4,5,6]])
 # Rank (no of rows) is 2
 matrix.ndim
 
-# Shape (no of rows and columns) is 2,4
+# Shape (no of rows and columns) is 2,4 . In order to add 2 `ndarray`'s they must have the same shape.
 matrix.shape
 
 # Size (no of elements)8
